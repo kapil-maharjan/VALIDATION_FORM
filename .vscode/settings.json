@@ -1,0 +1,7 @@
+{
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.quickSuggestions": "off",
+    "editor.inlineSuggest.enabled": false,
+    "javascript.suggest.autoImports": false,
+    "javascript.suggest.enabled": false
+}
